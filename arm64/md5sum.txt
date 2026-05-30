@@ -4,4 +4,4 @@ f00c157466a64aaf2e27ae1802f64b15 merlinclash_24.08.26.tar.gz
 5e201ff4a0dd5616c56b39fb10f672bb merlinclash_24.10.31.tar.gz
 c19deea39ab64337752903215e4089b5 merlinclash_25.01.19.tar.gz
 637ec7057015b870a1226469b35ddfd6 merlinclash_25.07.07.tar.gz
-b37c8d389508c251909b340d3422fda8 merlinclash_26.05.30.tar.gz
+509c1259babb36b643aace2e077f0155 merlinclash_26.05.30.tar.gz
